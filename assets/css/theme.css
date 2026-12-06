@@ -1,0 +1,2 @@
+:root{--pr:#e8590c;--pr-ink:#ba470a;--pr-tx:#ffffff;--pr2:#fdeee7;--sb:#141a26;--sb-tx:#e6e9f2;--sb-mu:#8f9bb3;--sb-hover:#272c37;--sb-active:#3a3f49}
+@media(prefers-color-scheme:dark){:root{--pr-ink:#e8590c;--pr2:rgba(232,89,12,.18)}}
